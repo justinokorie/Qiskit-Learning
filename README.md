@@ -1,0 +1,63 @@
+# Qiskit Learning
+
+My notes and practice notebooks as I learn quantum computing with [Qiskit](https://github.com/Qiskit/qiskit), IBM's open-source Python toolkit for quantum circuits.
+
+I'm working through IBM Quantum Learning's [Basics of quantum information](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information) course and implementing the ideas from each lesson in code.
+
+## Notebooks
+
+Everything is in the [`notebooks`](notebooks) folder, numbered in course order.
+
+### 01: Single systems
+
+How one qubit works on its own.
+
+- Representing quantum states as vectors of complex numbers
+- Measuring a state, and how its amplitudes set the probability of each outcome
+- Applying unitary operations (gates) such as X, Z, and Hadamard
+
+### 02: Multiple systems
+
+How several qubits behave as one combined system.
+
+- Building multi-qubit states with tensor products
+- Measuring only some of the qubits, and how that affects the rest
+- Applying multi-qubit operations such as controlled-NOT
+- Entangled states, such as the Bell states
+
+
+
+## Running them yourself
+
+You need Python 3.11 or newer and Git.
+
+1. Clone the repo:
+
+   ```
+   git clone https://github.com/justinokorie/Qiskit-Learning.git
+   cd Qiskit-Learning
+   ```
+
+2. Create and activate a virtual environment.
+
+   Windows (PowerShell):
+
+   ```
+   py -m venv .venv
+   .venv\Scripts\Activate.ps1
+   ```
+
+   Mac or Linux:
+
+   ```
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+
+3. Install the packages:
+
+   ```
+   pip install "qiskit[visualization]" qiskit-aer ipykernel
+   ```
+
+4. Open the folder in VS Code with the Python and Jupyter extensions installed, open a notebook, and select `.venv` as the kernel.
