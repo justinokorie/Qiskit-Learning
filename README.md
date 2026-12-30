@@ -25,7 +25,21 @@ How several qubits behave as one combined system.
 - Applying multi-qubit operations such as controlled-NOT
 - Entangled states, such as the Bell states
 
+### 03: Quantum Circuits
 
+Create and interacting with different quantum circuits in Qiskit
+
+- Building single and multi-qubit circuits
+- Experimenting with different gates, conditional gates, and classical bits
+- Learning how to create entangled bell states on a Quantum Circuit
+
+### 04: Entanglement Protocols
+
+Qiskit implementation of core entanglement-based protocols from the *Entanglement in action* section.
+
+- Quantum Teleportation
+- Superdense coding
+- CHSH game
 
 ## Running them yourself
 
