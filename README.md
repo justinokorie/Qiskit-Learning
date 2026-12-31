@@ -4,9 +4,14 @@ My notes and practice notebooks as I learn quantum computing with [Qiskit](https
 
 I'm working through IBM Quantum Learning's [Basics of quantum information](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information) course and implementing the ideas from each lesson in code.
 
+## Repository Structure
+
+- `notebooks/` — Practice notebooks numbered in course order.
+- `images/` — Shared assets containing all images used across the notebooks.
+
 ## Notebooks
 
-Everything is in the [`notebooks`](notebooks) folder, numbered in course order.
+Everything is in the [`notebooks`](notebooks) folder, numbered in course order. Supporting visuals are stored in [`images`](images).
 
 ### 01: Single systems
 
@@ -31,7 +36,7 @@ Create and interacting with different quantum circuits in Qiskit
 
 - Building single and multi-qubit circuits
 - Experimenting with different gates, conditional gates, and classical bits
-- Learning how to create entangled bell states on a Quantum Circuit
+- Learning how to create entangled Bell states on a Quantum Circuit
 
 ### 04: Entanglement Protocols
 
@@ -47,7 +52,7 @@ You need Python 3.11 or newer and Git.
 
 1. Clone the repo:
 
-   ```
+   ```bash
    git clone https://github.com/justinokorie/Qiskit-Learning.git
    cd Qiskit-Learning
    ```
@@ -56,21 +61,21 @@ You need Python 3.11 or newer and Git.
 
    Windows (PowerShell):
 
-   ```
+   ```powershell
    py -m venv .venv
    .venv\Scripts\Activate.ps1
    ```
 
    Mac or Linux:
 
-   ```
+   ```bash
    python3 -m venv .venv
    source .venv/bin/activate
    ```
 
 3. Install the packages:
 
-   ```
+   ```bash
    pip install "qiskit[visualization]" qiskit-aer ipykernel
    ```
 
